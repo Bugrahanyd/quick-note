@@ -8,7 +8,6 @@ C# WinForms tray app (~1.1k lines) + Python speech-to-text worker (~250 lines).
 
 > Built with Claude Code assistance. / Claude Code yardımıyla geliştirildi.
 
-![Screenshot placeholder](docs/screenshot-1.png)
 <!-- Ekran görüntüsü: AltGr+O kutusu ve tepsi simgesi buraya. -->
 
 ## English
